@@ -1,0 +1,6 @@
+﻿pyside6
+flask
+flask-cors
+qrcode
+pillow
+requests
